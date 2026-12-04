@@ -1,7 +1,7 @@
 ---
 title: Gaul's Campaigns
 ---
-BIG EDIT! Welcome! This is where I publish documentation for the games I run, including introductions, house rules, session recaps and handouts. 
+Welcome! This is where I publish documentation for the games I run, including introductions, house rules, session recaps and handouts. 
 
 Pick your campaign below. The search is contextual, so you'll only pull up stuff from the campaign you selected.
 
