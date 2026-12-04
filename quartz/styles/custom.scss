@@ -1,0 +1,150 @@
+@use "./base.scss";
+
+// Per-campaign looks. Every page's <body> carries its path in data-slug, so a
+// campaign's folder name picks its colours and fonts. They match the PDF
+// styles in the vault's _adventure-kit (crooked-moon.typ, barovia.typ).
+// The home page keeps the neutral look from quartz.config.ts.
+
+// Smaller UI text (explorer, search, dates) in a plain sans for every page.
+.explorer,
+.search,
+.content-meta,
+.breadcrumb-container,
+.toc,
+.backlinks,
+footer {
+  font-family: "Alegreya Sans", var(--bodyFont), sans-serif;
+}
+
+// The PDF download line the publish script adds under each title.
+p.pdf-download a {
+  display: inline-block;
+  padding: 0.35rem 0.9rem;
+  border-radius: 6px;
+  background: var(--secondary);
+  color: var(--light) !important;
+  font-family: "Alegreya Sans", sans-serif;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+// ---------------------------------------------------------------------------
+// The Crooked Moon: bone paper, nightshade plum, dusk orange, IM Fell
+// ---------------------------------------------------------------------------
+body[data-slug^="The-Crooked-Moon/"] {
+  --light: #f1e8d4;
+  --lightgray: #ddd0b4;
+  --gray: #a8957a;
+  --darkgray: #33291f;
+  --dark: #241c18;
+  --secondary: #45304f;
+  --tertiary: #b4531d;
+  --highlight: rgba(180, 83, 29, 0.1);
+  --headerFont: "IM Fell English SC", "Alegreya SC", serif;
+  background-image: radial-gradient(ellipse at 50% 35%, #f4ecdb 0%, #efe5cf 60%, #e3d3b2 100%);
+  background-attachment: fixed;
+
+  &::before {
+    // woven wicker band along the top
+    content: "";
+    display: block;
+    height: 10px;
+    border-top: 1px solid #a8916a;
+    border-bottom: 1px solid #a8916a;
+    background:
+      repeating-linear-gradient(90deg, transparent 0 3px, rgba(138, 111, 74, 0.35) 3px 4px) 0 0 / 8px 5px repeat-x,
+      repeating-linear-gradient(0deg, transparent 0 1px, rgba(138, 111, 74, 0.35) 1px 2px) 4px 5px / 8px 5px repeat-x;
+  }
+
+  h1.article-title,
+  .page-title {
+    transform: rotate(-1.2deg);
+    transform-origin: left center;
+  }
+  h1, h2, h3, h4, .page-title, h1.article-title {
+    color: var(--secondary);
+    font-weight: 400;
+  }
+  article h2 {
+    border-bottom: 1px solid var(--secondary);
+    padding-bottom: 0.15em;
+  }
+  article ul > li::marker {
+    color: var(--tertiary);
+    content: "☾  ";
+  }
+}
+
+:root[saved-theme="dark"] body[data-slug^="The-Crooked-Moon/"] {
+  --light: #1c1720;
+  --lightgray: #3a3040;
+  --gray: #8c7c92;
+  --darkgray: #e3d8c4;
+  --dark: #f1e8d4;
+  --secondary: #c9a8d8;
+  --tertiary: #e07a3a;
+  background-image: radial-gradient(ellipse at 50% 30%, #241d29 0%, #1c1720 60%, #141017 100%);
+}
+
+// ---------------------------------------------------------------------------
+// Barovia: cold ivory, blood red blackletter, Cormorant small caps
+// ---------------------------------------------------------------------------
+body[data-slug^="Barovia/"] {
+  --light: #f0ece6;
+  --lightgray: #d9d1cb;
+  --gray: #9c918f;
+  --darkgray: #2a2427;
+  --dark: #1d1a1c;
+  --secondary: #8a0f14;
+  --tertiary: #8a0f14;
+  --highlight: rgba(138, 15, 20, 0.08);
+  --headerFont: "Cormorant SC", "Alegreya SC", serif;
+  background-image: radial-gradient(ellipse at 50% 35%, #f2eee8 0%, #ece6e0 60%, #d6ceca 100%);
+  background-attachment: fixed;
+
+  &::before {
+    // black band with a blood red edge
+    content: "";
+    display: block;
+    height: 8px;
+    background: #1d1a1c;
+    border-bottom: 2px solid #8a0f14;
+  }
+
+  h1.article-title,
+  article h1,
+  .page-title {
+    font-family: "UnifrakturMaguntia", serif;
+    font-weight: 400;
+    color: var(--secondary);
+  }
+  h1.article-title {
+    font-size: 2.6rem;
+    line-height: 1.15;
+  }
+  h2, h3 {
+    font-weight: 700;
+    color: var(--secondary);
+  }
+  h4 {
+    color: var(--dark);
+  }
+  article h2 {
+    border-bottom: 1px solid var(--dark);
+    padding-bottom: 0.15em;
+  }
+  article ul > li::marker {
+    color: var(--secondary);
+  }
+}
+
+:root[saved-theme="dark"] body[data-slug^="Barovia/"] {
+  --light: #141113;
+  --lightgray: #332b2f;
+  --gray: #85797d;
+  --darkgray: #e6dfd8;
+  --dark: #f4eee8;
+  --secondary: #d1343b;
+  --tertiary: #d1343b;
+  background-image: radial-gradient(ellipse at 50% 30%, #1d181b 0%, #141113 60%, #0c0a0b 100%);
+}
