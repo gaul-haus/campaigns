@@ -48,7 +48,7 @@ export default (() => {
             {/* Fonts for the per-campaign looks in styles/custom.scss */}
             <link
               rel="stylesheet"
-              href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&family=IM+Fell+English:ital@0;1&family=UnifrakturMaguntia&family=Grenze+Gotisch:wght@300;500;600&family=Cormorant+SC:wght@500;700&family=Alegreya+Sans:wght@400;700&display=swap"
+              href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&family=IM+Fell+English:ital@0;1&family=UnifrakturMaguntia&family=MedievalSharp&family=Pirata+One&family=Cormorant+SC:wght@500;700&family=Alegreya+Sans:wght@400;700&display=swap"
             />
             {cfg.theme.typography.title && (
               <link rel="stylesheet" href={googleFontSubsetHref(cfg.theme, cfg.pageTitle)} />
