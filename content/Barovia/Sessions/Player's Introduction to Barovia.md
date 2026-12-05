@@ -15,6 +15,14 @@ tags:
 
 <p class="pdf-download"><a href="./Players-Introduction-to-Barovia.pdf">Download the printable PDF</a></p>
 
+> [!callout] Before Session Zero
+> Everything below is reference. This box is the part you need to do. Fill in the **[Before Session Zero form](https://docs.google.com/forms/d/e/1FAIpQLScM0245ByJjJZVAN-yFhSThA_PlJmy9xh5RFMLGbl3nN8NI7A/viewform)** (about ten minutes, and only I see your answers). It covers:
+> - [ ] **Your lines and veils**, privately. See *Safety Tools*.
+> - [ ] **Three questions**: what your character loves, fears and regrets. See *Building a character*.
+> - [ ] **Your subclass.** You start at 3rd level. See *Classes*.
+> - [ ] **Why you took the Daggerford job.** See *Last words*.
+> - [ ] *Optional:* a new background or species. See *Backgrounds* and *Species*.
+
 # Welcome to Barovia
 This is a gothic horror campaign. You'll play heroes who end up trapped in Barovia, a small, mist-bound valley ruled by an old and patient evil. Getting out isn't easy, and staying alive isn't guaranteed.
 
@@ -34,9 +42,9 @@ Play this campaign like you're in a horror story, because you are. Your characte
 - Light, rest, food, holy water, silver, and trust are all in short supply.
 - Plenty of problems get solved by talking, sneaking, bargaining, or straight up leaving the situation behind. Some, however, can't be solved at all, only survived.
 - The folk you help, hurt, or ignore will remember. The land will change around you.
-- You''ll meet the villain early and more than once. He's interested in you, and that should worry you.
+- You'll meet the villain early and more than once. He's interested in you, and that should worry you.
 - Expect quiet scenes, conversations by the fire, and slow tension between bursts of action. Lean into them.
-Horror works best when the players are in on it. Let your character be scared. Describe the hair on their neck rising. Making the bad choice when it's what they'd do. You don't win by never being afraid; you win by being afraid and facing it anyway.
+Horror works best when the players are in on it. Let your character be scared. Describe the hair on their neck rising. Make the bad choice when it's what they'd do. You don't win by never being afraid; you win by being afraid and facing it anyway.
 
 # Safety Tools
 Horror only works if everyone trusts the table. We'll use a few simple tools to help protect that trust.
@@ -73,14 +81,18 @@ Any character works, but some character options come with built-in hooks for a h
 
 **For those who want a completely new character,** consider the character options mentioned below.
 
+One of you can begin with a strange keepsake from a land you've never heard of. Tell me if you would like that to be your character.
+
 ## Backgrounds
-The following list are recommended backgrounds for a horror campaign:
+*Your choice: keep your background or swap to one of these.*
+
+These backgrounds suit a horror campaign:
 - From the *Player's Handbook:* Acolyte, Charlatan, Hermit, Sage, Soldier, Criminal, Entertainer, Noble, and Wayfarer
 - From *Ravenloft: Horrors Within:* Haunted One, Investigator, Mist Wanderer, and Spirit Medium
 I should probably explain the two lists. Those from the *Player's Handbook* are from the core rules of the game. The second is from a recent supplement on horror campaigns. Hell, Barovia is a big part of it! More about these backgrounds below.
 
 ### Haunted One
-You are haunted by the events of your past. Whether it was a lone terrible incident or an accumulation or painful moments, you bear the unshakable weight of what happened to you. You've tried to bury it and run away from it, to no avail; it can't be slain with a sword or banished via magic. Nevertheless, you persist.
+You are haunted by the events of your past. Whether it was a lone terrible incident or an accumulation of painful moments, you bear the unshakable weight of what happened to you. You've tried to bury it and run away from it, to no avail; it can't be slain with a sword or banished via magic. Nevertheless, you persist.
 
 ### Investigator
 You relentlessly seek the truth. Perhaps you witnessed something remarkable or terrible and now desire to unravel its mystery, or maybe you’re motivated by universal justice and honesty. Whether the cases you’re embroiled in are local crimes or eldritch conspiracies, you’re driven to reveal what others would keep hidden.
@@ -94,9 +106,11 @@ Through strange rituals and fateful encounters, you’ve discovered that you bea
 > [!callout] Dark Gifts
 > Two of the backgrounds, *Mist Wanderer* and *Spirit Medium*, offer **Dark Gifts** feats rather than Origin feats. The *Haunted One* and *Investigator* backgrounds provide a choice between an Origin feat and a Dark Gift feat, so you can tailor your character's relationship to sinister forces in their past.
 > 
-> The Dark Powers influence many who struggle within their clutches, tempting both the innocent and the ambitious whispered promises. These sinister bargains come in dreams or mysterious visions. Their terms are always clear and their prices terrible. Dark Gifts represent an insidious deal with a Darklord or some other malevolent force. They are both a boon and a bane.
+> The Dark Powers influence many who struggle within their clutches, tempting both the innocent and the ambitious with whispered promises. These sinister bargains come in dreams or mysterious visions. Their terms are always clear and their prices terrible. Dark Gifts represent an insidious deal with a Darklord or some other malevolent force. They are both a boon and a bane.
 
 ## Classes
+*Your choice: your subclass, since you start at 3rd level.*
+
 Like Backgrounds, any will do. It's all about how you season them.
 
 | Class     | Horror Seasoning                                                            |
@@ -113,7 +127,7 @@ Like Backgrounds, any will do. It's all about how you season them.
 | Sorcerer  | Power from a bloodline or event they don't fully understand                 |
 | Warlock   | A pact that came with a price, and a patron with an agenda                  |
 | Wizard    | A scholar of the forbidden; an occultist who reads too much                 |
-It's worth knowing *Ravenloft: Horrors Within* came with new horror-themed subclasses. These are worth knowing for when you choose a subclass at level three. These might influence your Class decision.
+We start at 3rd level, so you'll pick a subclass before the first session. *Ravenloft: Horrors Within* added these horror-themed ones:
 - Reanimator (Artificer)
 - College of Spirits (Bard)
 - Grave Domain (Cleric)
@@ -123,6 +137,8 @@ It's worth knowing *Ravenloft: Horrors Within* came with new horror-themed subcl
 - Undead Patron (Warlock)
 
 ## Species
+*Your choice, optional: keep your species or pick one of these.*
+
 Should you wish to change up your species altogether, *Ravenloft: Horrors Within* added these new species to the mix.
 - Dhampir: The living who possess vampiric prowess but are cursed with macabre hunger.
 - Hexblood: Those infused with fey magic as a result of eldritch energy or mysterious witchcraft.
@@ -130,17 +146,19 @@ Should you wish to change up your species altogether, *Ravenloft: Horrors Within
 - Reborn: Individuals who have died yet inexplicably live. Whatever their origins, reborn know a new life and seek experiences and answers all their own.
 
 # Last words and things to think about
-You don't need a new character to play this. A character from the mini-campaign can fit fine with a few tweaks, mostly to their inner life rather than their stats.
+You don't need a new character. Your character from the Golden Vault heist fits fine at 3rd level (you've had a few months of quieter jobs since Waterdeep) with a few tweaks, mostly to their inner life rather than their stats.
 1.  Find their soft spot. Most characters already have something they care about. Name it clearly, and think about how it could be threatened.
 2.  Give them a fear. If they've never been afraid of anything on screen, pick something now. It can be new, born from whatever happened last campaign.
 3.  Dig up an old wound. Look at their history for a loss, failure or bad decision. Gothic horror loves the past coming back.
 4.  Dial down the swagger. A character who laughs everything off can still work, but it's more fun if the jokes start to sound forced as things get worse.
 5.  Rethink their gear. Barovia is poor and isolated. If your character arrives with a lot of magic items or wealth, talk to me; some may not come with you, or may work differently here.
-6.  Decide how they arrived. Write one or two sentences on what they were doing when the fog rolled in.
+6.  Decide what your character thinks of the job. You and your cousins took a contract to look into disappearances in Daggerford. Why did you say yes, and what do you expect to find?
+7.  Pick a flaw, a bond and a motivation from the [Reloaded character tables](https://eidolonpublishing.com/adventures/curse-of-strahd-reloaded/character-creation). Choose a flaw Barovia could use against you.
 
 ## Things to ponder for Session Zero
+- Your subclass
 - Your character concept in 1-2 sentences
 - What they love, fear, and regret
-- Why they're traveling
+- Why they took the Daggerford job
 - Background, class, and anything you want to tweak
 - Your **Lines and Veils**
