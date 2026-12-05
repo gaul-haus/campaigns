@@ -14,4 +14,5 @@ Don't edit `content/` by hand. In Obsidian, mark a note with `visibility: Player
 - `quartz/components/scripts/search.inline.ts`: search results stay inside the current campaign.
 - `quartz/styles/custom.scss`: a look per campaign (The Crooked Moon, Barovia) keyed on the page path.
 - `quartz/components/Head.tsx`: loads the campaign fonts.
+- Barovia headings: Grenze Gotisch throughout (Light small caps for titles and H1, heavier mixed case for H2 and smaller).
 - `quartz.config.ts`: site name, colours, no SPA navigation, no analytics.

@@ -87,64 +87,103 @@ body[data-slug^="The-Crooked-Moon/"] {
 }
 
 // ---------------------------------------------------------------------------
-// Barovia: cold ivory, blood red blackletter, Cormorant small caps
+// Barovia: pale grey parchment, plum titles, olive and indigo subheads,
+// magenta links. Colours taken from D&D Beyond's Ravenloft reader.
 // ---------------------------------------------------------------------------
 body[data-slug^="Barovia/"] {
-  --light: #f0ece6;
-  --lightgray: #d9d1cb;
-  --gray: #9c918f;
-  --darkgray: #2a2427;
-  --dark: #1d1a1c;
-  --secondary: #8a0f14;
-  --tertiary: #8a0f14;
-  --highlight: rgba(138, 15, 20, 0.08);
+  --light: #f5f3f2;
+  --lightgray: #dedad8;
+  --gray: #8f8a8c;
+  --darkgray: #222222;
+  --dark: #1c1a1b;
+  --secondary: #a03877;
+  --tertiary: #a03877;
+  --highlight: rgba(160, 56, 119, 0.08);
   --headerFont: "Cormorant SC", "Alegreya SC", serif;
-  background-image: radial-gradient(ellipse at 50% 35%, #f2eee8 0%, #ece6e0 60%, #d6ceca 100%);
+  --barovia-title: #3c1f37;
+  --barovia-h2: #6f8a43;
+  --barovia-h3: #505393;
+  background-image: radial-gradient(ellipse at 50% 35%, #f7f6f5 0%, #f2f0ef 60%, #e2dfdd 100%);
   background-attachment: fixed;
 
   &::before {
-    // black band with a blood red edge
+    // plum band with a magenta edge
     content: "";
     display: block;
     height: 8px;
-    background: #1d1a1c;
-    border-bottom: 2px solid #8a0f14;
+    background: var(--barovia-title);
+    border-bottom: 2px solid var(--secondary);
   }
 
+  // Big headings (site title, page title, H1): Grenze Gotisch Light in small
+  // caps, a free stand-in for Runholdy (a paid font).
   h1.article-title,
   article h1,
   .page-title {
-    font-family: "UnifrakturMaguntia", serif;
-    font-weight: 400;
-    color: var(--secondary);
+    font-family: "Grenze Gotisch", "UnifrakturMaguntia", serif;
+    font-weight: 300;
+    font-variant: small-caps;
+    letter-spacing: 0.01em;
+    color: var(--barovia-title);
+  }
+  .page-title a {
+    color: var(--barovia-title);
+  }
+  article h1 {
+    font-size: 2.3rem;
   }
   h1.article-title {
-    font-size: 2.6rem;
+    font-size: 2.8rem;
     line-height: 1.15;
   }
-  h2, h3 {
-    font-weight: 700;
-    color: var(--secondary);
-  }
-  h4 {
-    color: var(--dark);
+  // Smaller headings: Grenze Gotisch, a free textura close to Raven Hell Gothic.
+  article h2,
+  article h3,
+  article h4,
+  article h5,
+  article h6 {
+    font-family: "Grenze Gotisch", "UnifrakturMaguntia", serif;
+    letter-spacing: 0.01em;
   }
   article h2 {
-    border-bottom: 1px solid var(--dark);
-    padding-bottom: 0.15em;
+    font-weight: 600;
+    font-size: 1.9rem;
+    color: var(--barovia-h2);
+  }
+  article h3 {
+    font-weight: 500;
+    font-size: 1.5rem;
+    color: var(--barovia-h3);
+  }
+  article h4,
+  article h5,
+  article h6 {
+    font-weight: 500;
+    color: var(--barovia-title);
   }
   article ul > li::marker {
+    color: var(--secondary);
+  }
+  article em {
     color: var(--secondary);
   }
 }
 
 :root[saved-theme="dark"] body[data-slug^="Barovia/"] {
-  --light: #141113;
-  --lightgray: #332b2f;
-  --gray: #85797d;
-  --darkgray: #e6dfd8;
-  --dark: #f4eee8;
-  --secondary: #d1343b;
-  --tertiary: #d1343b;
-  background-image: radial-gradient(ellipse at 50% 30%, #1d181b 0%, #141113 60%, #0c0a0b 100%);
+  --light: #161217;
+  --lightgray: #322a33;
+  --gray: #8a8089;
+  --darkgray: #e4dfe3;
+  --dark: #f3eef2;
+  --secondary: #e07ab5;
+  --tertiary: #e07ab5;
+  --highlight: rgba(224, 122, 181, 0.1);
+  --barovia-title: #d6aacd;
+  --barovia-h2: #a9c47a;
+  --barovia-h3: #a3a6e6;
+  background-image: radial-gradient(ellipse at 50% 30%, #211a22 0%, #161217 60%, #0d0a0e 100%);
+
+  &::before {
+    background: #3c1f37;
+  }
 }
