@@ -115,50 +115,45 @@ body[data-slug^="Barovia/"] {
     border-bottom: 2px solid var(--secondary);
   }
 
-  // Big headings (site title, page title, H1): Grenze Gotisch Light in small
-  // caps, a free stand-in for Runholdy (a paid font).
+  // Big headings (site title, page title, H1): MedievalSharp.
   h1.article-title,
   article h1,
   .page-title {
-    font-family: "Grenze Gotisch", "UnifrakturMaguntia", serif;
-    font-weight: 300;
-    font-variant: small-caps;
-    letter-spacing: 0.01em;
+    font-family: "MedievalSharp", "UnifrakturMaguntia", serif;
+    font-weight: 400;
     color: var(--barovia-title);
   }
   .page-title a {
     color: var(--barovia-title);
   }
   article h1 {
-    font-size: 2.3rem;
+    font-size: 2.1rem;
   }
   h1.article-title {
-    font-size: 2.8rem;
+    font-size: 2.6rem;
     line-height: 1.15;
   }
-  // Smaller headings: Grenze Gotisch, a free textura close to Raven Hell Gothic.
+  // Smaller headings: Pirata One.
   article h2,
   article h3,
   article h4,
   article h5,
   article h6 {
-    font-family: "Grenze Gotisch", "UnifrakturMaguntia", serif;
+    font-family: "Pirata One", "UnifrakturMaguntia", serif;
+    font-weight: 400;
     letter-spacing: 0.01em;
   }
   article h2 {
-    font-weight: 600;
     font-size: 1.9rem;
     color: var(--barovia-h2);
   }
   article h3 {
-    font-weight: 500;
     font-size: 1.5rem;
     color: var(--barovia-h3);
   }
   article h4,
   article h5,
   article h6 {
-    font-weight: 500;
     color: var(--barovia-title);
   }
   article ul > li::marker {
