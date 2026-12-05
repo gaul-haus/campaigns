@@ -111,18 +111,22 @@ body[data-slug^="Barovia/"] {
     border-bottom: 2px solid #8a0f14;
   }
 
-  // Big headings (site title, page title, H1): Runholdy, falling back to
-  // UnifrakturMaguntia until a licensed web copy of Runholdy is in
-  // quartz/static/fonts (see the @font-face at the end of this file).
+  // Big headings (site title, page title, H1): Grenze Gotisch Light in small
+  // caps, a free stand-in for Runholdy (a paid font).
   h1.article-title,
   article h1,
   .page-title {
-    font-family: "Runholdy", "UnifrakturMaguntia", serif;
-    font-weight: 400;
+    font-family: "Grenze Gotisch", "UnifrakturMaguntia", serif;
+    font-weight: 300;
+    font-variant: small-caps;
+    letter-spacing: 0.01em;
     color: var(--secondary);
   }
+  article h1 {
+    font-size: 2.3rem;
+  }
   h1.article-title {
-    font-size: 2.6rem;
+    font-size: 2.8rem;
     line-height: 1.15;
   }
   // Smaller headings: Grenze Gotisch, a free textura close to Raven Hell Gothic.
@@ -170,15 +174,3 @@ body[data-slug^="Barovia/"] {
   background-image: radial-gradient(ellipse at 50% 30%, #1d181b 0%, #141113 60%, #0c0a0b 100%);
 }
 
-// Runholdy (Alit Design) is a paid font. Until a web licence is bought, only a
-// copy installed on the reader's own computer is used; everyone else sees the
-// UnifrakturMaguntia fallback. Once licensed, add the file as
-// quartz/static/fonts/Runholdy.woff2 and uncomment the url() line.
-@font-face {
-  font-family: "Runholdy";
-  src:
-    local("Runholdy"),
-    local("Runholdy-Regular");
-    // url("./static/fonts/Runholdy.woff2") format("woff2");
-  font-display: swap;
-}
