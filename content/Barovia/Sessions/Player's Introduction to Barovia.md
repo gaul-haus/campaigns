@@ -1,16 +1,16 @@
 ---
-sheet: "Standard journal (Sessions)"
-visibility: "Players"
-status: "Planned"
-world: "Barovia"
+sheet: Standard journal (Sessions)
+visibility: Players
+status: Planned
+world: Barovia
 style: barovia
-title: "Player's Introduction to Barovia"
-subtitle: "A gothic horror campaign in the mists"
-number: Alpha
+title: Player's Introduction to Barovia
+subtitle: A gothic horror campaign in the mists
+number: "0"
 date: 2026-12-03
 tags:
-  - "sessions"
-  - "prep"
+  - sessions
+  - prep
 ---
 
 <p class="pdf-download"><a href="./Players-Introduction-to-Barovia.pdf">Download the printable PDF</a></p>
