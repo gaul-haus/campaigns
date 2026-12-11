@@ -9,7 +9,7 @@ date: 2026-12-10
 startTime: Start time (HH:mm
 endTime: End time (HH:mm
 allDay: false
-in_game_date: 6 Chest 1491
+in_game_date: 6 Chest1491
 tags:
   - sessions
   - prep
